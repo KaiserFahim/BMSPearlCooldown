@@ -1,0 +1,4 @@
+# Applies to normal ender pearls in all worlds and all game modes.
+# Existing cooldowns longer than this value (e.g. anti-pearl effects) are preserved.
+enabled: true
+cooldown-seconds: 5

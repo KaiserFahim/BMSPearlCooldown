@@ -1,0 +1,15 @@
+name: BMSPearlCooldown
+version: '1.0.0'
+main: bms.pearl.BMSPearlCooldown
+api-version: '1.21'
+description: Configurable five-second ender pearl cooldown, preserving longer pearl locks.
+softdepend: [BlazeRoyale]
+commands:
+  pearlcooldown:
+    description: Show, reload or test the ender pearl cooldown.
+    usage: /pearlcooldown [status|reload|test]
+    permission: bms.pearlcooldown.admin
+permissions:
+  bms.pearlcooldown.admin:
+    description: Manage the pearl cooldown plugin.
+    default: op

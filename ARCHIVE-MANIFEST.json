@@ -1,0 +1,23 @@
+{
+  "name": "BMSPearlCooldown",
+  "repo": "BMSPearlCooldown",
+  "version": "1.0.0",
+  "live": false,
+  "artifact": "artifacts/BMSPearlCooldown-1.0.0.jar",
+  "sha256": "1445ccca6ea0529f23368fabc827a1a628c72ad4950089034df5c41034f572e6",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/pearl/BMSPearlCooldown",
+      "source": "G:\\CodexScratch\\BMS-BattleRoyale-20261103\\session-work\\pearl-cooldown\\BMSPearlCooldown.java",
+      "sha256": "96ea5b29da76497d4632f418b473c65ea9f173e78051422f8709337c276ed379",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-11-03\\api-ptlc-wdoif2rxjcghq28hlkjpc2kei60eubudwwpsdlzvf0r-https-sg1-kaiserfahim\\outputs\\BMSPearlCooldown-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
